@@ -4,6 +4,8 @@ The idea is to create a website which will help people see working examples of d
 
 We can use this [github repository](https://github.com/benjaffe/android-layout) to view the layout xml on the web. The repository is Open Source.
 
+Here is a working example of the same:
+http://labs.udacity.com/android-visualizer/
 
 
 
